@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Advanced Search</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar navbar-advanced">
+        <a href="index.html" class="logo-small" aria-label="Google">
+            <span class="blue">G</span><span class="red">o</span><span class="yellow">o</span><span class="blue">g</span><span class="green">l</span><span class="red">e</span>
+        </a>
+        <a href="index.html">Google Search</a>
+    </header>
+
+    <div class="advanced-header">
+        <h1>Advanced Search</h1>
+    </div>
+
+    <main class="advanced-container">
+        <p class="advanced-subheading">Find pages with...</p>
+
+        <form action="https://www.google.com/search" method="GET" class="advanced-form">
+            <div class="form-row">
+                <label for="all-words">all these words:</label>
+                <input type="text" id="all-words" name="as_q" class="advanced-input">
+            </div>
+
+            <div class="form-row">
+                <label for="exact-phrase">this exact word or phrase:</label>
+                <input type="text" id="exact-phrase" name="as_epq" class="advanced-input">
+            </div>
+
+            <div class="form-row">
+                <label for="any-words">any of these words:</label>
+                <input type="text" id="any-words" name="as_oq" class="advanced-input">
+            </div>
+
+            <div class="form-row">
+                <label for="none-words">none of these words:</label>
+                <input type="text" id="none-words" name="as_eq" class="advanced-input">
+            </div>
+
+            <div class="form-row submit-row">
+                <div class="spacer"></div>
+                <div class="submit-wrapper">
+                    <input type="submit" value="Advanced Search" class="btn-advanced">
+                </div>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
